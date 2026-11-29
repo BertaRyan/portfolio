@@ -22,11 +22,22 @@ const Navbar = () => {
         <Hamburger color="white" className="mobile-nav" style={{ zIndex: "99" }} toggled={isOpen} toggle={setOpen} />
                <div className={isOpen ? "mobile-nav-container open" : "mobile-nav-container"}>
                 <ul className="mobile-nav-list">
-                  {
-                      navLinks.map((link) => {
-                        return <li key={link.id} className={isOpen ? `mobile-nav-link mobile-nav-open` : `mobile-nav-link`} onClick={() => setOpen(false)} ><a href={link.path}>{link.name}</a></li>
-                      })
-                  }
+            {
+              navLinks.map((link) => {
+                return (
+                  <li
+                    key={link.id}
+                    className={isOpen ? "mobile-nav-link mobile-nav-open" : "mobile-nav-link"}
+                    onClick={() => {
+                      alert(`You clicked ${link.name}`);
+                      setOpen(false);
+                    }}
+                  >
+                    <a href={link.path}>{link.name}</a>
+                  </li>
+                );
+              })
+            }
                   </ul>
                 </div>
         </nav>

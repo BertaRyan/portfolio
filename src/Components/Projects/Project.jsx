@@ -63,12 +63,12 @@ const Project = () => {
                                 {project.tech.map((tech, index) =>{
                                     if(window.innerWidth < 500 && index <= 4){
                                     
-                                        return <div className="tech-tag" style={{ background: `rgb(${Math.floor(Math.random() * 256)},${Math.floor(Math.random() * 256)},${Math.floor(Math.random() * 256)})` }}>
+                                        return <div className="tech-tag" style={{ background: `rgb(${Math.floor(Math.random() * 156)},${Math.floor(Math.random() * 156)},${Math.floor(Math.random() * 156)})` }}>
                                             {tech}
                                         </div>
                                     } else if(window.innerWidth > 500){
                                         
-                                        return <div className="tech-tag" style={{ background: `rgb(${Math.floor(Math.random() * 256)},${Math.floor(Math.random() * 256)},${Math.floor(Math.random() * 256)})` }}>
+                                        return <div className="tech-tag" style={{ background: `rgb(${Math.floor(Math.random() * 155)},${Math.floor(Math.random() * 156)},${Math.floor(Math.random() * 156)})` }}>
                                             {tech}
                                         </div>
                                     }else{

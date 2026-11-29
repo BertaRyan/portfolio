@@ -5,7 +5,7 @@ const Contact = () => {
       <section className="contact-section" id="contact">
           <iframe
               src="https://tally.so/r/q5Vgpg?transparentBackground=1"
-              width="100%"
+              width="1400px"
               height="900"
               title="Let's Talk Opportunities"
               loading="lazy"

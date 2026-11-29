@@ -14,8 +14,8 @@ const Hero = () => {
           <p className="hero-text">I'm Ryan</p>
           <h2 className="hero-sub-heading">Full Stack Developer</h2>
             <div className="dual-btn-container">
-              <a className="filledBtn" href="#projects">Projects</a>
-              <a className="outlinedBtn" href={resume} download="WebDeveloperResumeCurrent.pdf">My Resume</a>
+              <a className="filledBtn" href="#projects">Veiw Projects</a>
+            <a className="outlinedBtn" href={resume} download="WebDeveloperResumeCurrent.pdf">Download CV</a>
             </div>
         </div>  
       </div>

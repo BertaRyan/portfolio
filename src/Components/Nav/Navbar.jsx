@@ -10,7 +10,7 @@ const Navbar = () => {
   return (
     <header>
         <nav>
-              <div className="logo">Ryan <span className="accent-color">Berta</span></div>
+        <a className="navo-logo" href="#top"><div className="logo">Ryan <span className="accent-color">Berta</span></div></a>
             
                   <ul className="nav-links">
                     {navLinks.map((link) => {
@@ -22,7 +22,7 @@ const Navbar = () => {
                 <ul className="mobile-nav-list">
                   {
                       navLinks.map((link) => {
-                        return <li className={isOpen ? `mobile-nav-link mobile-nav-open` : `mobile-nav-link`} onClick={() => setOpen(false)} key={link.id}><a href={link.path}>{link.name}</a></li>
+                        return <li key={link.id} className={isOpen ? `mobile-nav-link mobile-nav-open` : `mobile-nav-link`} onClick={() => setOpen(false)} ><a href={link.path}>{link.name}</a></li>
                       })
                   }
                   </ul>

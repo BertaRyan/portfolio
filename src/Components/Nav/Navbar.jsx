@@ -28,10 +28,6 @@ const Navbar = () => {
                   <li
                     key={link.id}
                     className={isOpen ? "mobile-nav-link mobile-nav-open" : "mobile-nav-link"}
-                    onClick={() => {
-                      alert(`You clicked ${link.name}`);
-                      setOpen(false);
-                    }}
                   >
                     <a href={link.path}>{link.name}</a>
                   </li>

@@ -104,6 +104,13 @@ transition:.5s;
 
 /* Mobile Navigation */
 
+.mobile-nav{
+    position: relative;
+    z-index: 10000;
+    touch-action: manipulation;
+    cursor: pointer;  
+}
+
 .mobile-nav-container.open{
    left:0%;
    top: 0%;

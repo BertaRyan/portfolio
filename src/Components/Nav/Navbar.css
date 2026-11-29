@@ -128,6 +128,22 @@ transition:.5s;
     transition-delay:.25s;
 }
 
+.mobile-nav-container {
+    position: fixed;
+    width: 100%;
+    height: 100dvh;
+    top: 0;
+    left: 100%;
+    visibility: hidden;
+    transition: left 0.3s ease;
+    z-index: 9999;
+}
+
+.mobile-nav-container.open {
+    left: 0;
+    visibility: visible;
+}
+
 .mobile-nav-list{
     position:relative;
     top:15%;

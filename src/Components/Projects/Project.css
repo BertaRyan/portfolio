@@ -1,0 +1,169 @@
+/* OR fine-grained control using selectors */
+.swiper-button-next svg,
+.swiper-button-prev svg {
+    width: 26px;
+    height: 26px;
+    fill: var(--accent-color) !important;
+}
+
+.project-section-container{
+    position: relative;
+    padding:80px 0;
+}
+
+.projects-title{
+        text-align: center;
+            margin: 30px 0 60px;
+            font-size: 80px;
+}
+
+.tag-title{
+    font-size:20px;
+    font-family: "Lato";
+}
+
+.project-section{
+    max-width: 1400px;
+    margin: 0 auto;
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+    max-height: 500px;
+}
+
+.project-container{
+display:flex;
+height:500px;
+justify-content:center;
+align-items:center;
+   
+}
+
+.project-left-content{
+    display:flex;
+    justify-content:center;
+    width:60%;
+    height:100%;
+
+}
+
+.project-left-content img{
+    width:80%;
+    object-fit:cover;
+    height:100%;
+}
+.project-right-content {
+    display:flex;
+    justify-content:space-between;
+    flex-direction:column;
+    width:40%;
+    padding:20px 40px 20px 40px;
+    height:100%;
+    h2{
+        font-size:40px;
+        line-height:40px;
+        letter-spacing:3px;
+    }
+    p{
+        margin:30px 0;
+    }
+
+}
+
+.project-tags{
+    margin-top:30px;
+}
+
+.project-tag-list{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin:15px 0;
+}
+
+.tech-tag{
+    width:max-content;
+    padding:2px 5px;
+    border-radius:25px;
+    height:100%;
+}
+
+@media (max-width: 1130px){
+
+  .project-left-content, .project-right-content{
+    width:80%;
+  }
+    .project-right-content .dual-btn-container > a{
+        padding:5px 30px;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+}
+
+@media (max-width:790px){
+    .project-left-content,
+        .project-right-content {
+            width: 100%;
+        }
+
+        .project-container{
+            flex-direction:column;
+        }
+      
+      .project-left-container{
+        width:40%;
+      }
+      .project-left-content img {
+          width: 60%;
+    
+       }
+
+       .project-right-content h2{
+        font-size:30px;
+        display:inline-block;
+       }
+
+       .project-right-content{
+        width:80%;
+        justify-content:center;
+        h2{
+            text-align:center;
+        }
+        p{
+            margin:10px 0;
+            font-size:16px;
+        }
+       }
+      .tag-title{
+        font-size:16px;
+        margin:0;
+        display:inline-block;
+      }
+      .tech-tag{
+        font-size:10px;
+      }
+    .project-right-content p{
+        margin:5px 0;
+        font-size:12px;
+    }
+
+    .project-right-content .dual-btn-container a{
+        padding:2px 15px;
+        font-size:12px;
+    }
+    /* .project-section-container h2{
+        font-size:50px;
+    } */
+}
+
+@media (max-width:500px){
+    .project-section-container{
+        padding: 40px 0;
+    }
+    .projects-title{
+        font-size:60px;
+    }
+}
+
+

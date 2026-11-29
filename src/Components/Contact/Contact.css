@@ -1,0 +1,14 @@
+.contact-section {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.contact-section iframe {
+    display: block;
+    width: 100%;
+    min-height: 700px;
+    border: none;
+    margin-top:-200px;
+}

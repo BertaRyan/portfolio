@@ -1,0 +1,53 @@
+.tech-banner-container{
+    width:100%;
+    background: var(--accent-color);
+    padding: 30px 0;
+    border-top:3px solid var(--primary-bg)
+}
+.banner-section {
+display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width:1400px;
+    margin: 0 auto;
+}
+
+.tech-logo{
+    filter: drop-shadow( 12px 12px 5px var(--primary-bg));
+}
+
+@media (max-width: 1400px){
+    .banner-section{
+        padding: 0 20px;
+    }
+}
+
+@media (max-width:1034px){
+    .tech-banner-container{
+        overflow:scroll;
+        flex-wrap:wrap;
+        justify-content:center;
+        align-items:center;
+    }
+    .banner-section > div {
+        width:23%;
+
+    }
+    .tech-container{
+        width:100%;
+    }
+    .tech-logo{
+        width: 70px;
+    }
+}
+
+@media (max-width: 700px){
+    .tech-logo {
+            width: 50px;
+        }
+}
+@media (max-width: 520px){
+    .tech-logo {
+            width: 30px;
+        }
+}

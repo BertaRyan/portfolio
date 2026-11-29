@@ -10,7 +10,7 @@ import AWS from '../assets/icons8-aws-96.png'
 //Project Imports
 import pokedex from "../assets/pokedex.webp"
 import drinkMaster from "../assets/drinkmaster.webp"
-import personDetector from "../assets/personDetector.webp"
+import personDetector from "../assets/persondetector.webp"
 
 export const navLinks = [
     {id:0, name: "Home", path:'#top' },

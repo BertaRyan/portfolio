@@ -160,7 +160,7 @@ transition:.5s;
     display: flex;
     font-size: 40px;
     color: white;
-    z-index: 9999;
+    z-index: 99999999999999999999999999999999999999999;
     transition: transform .4s ease;
     pointer-events:fill;
     a {
@@ -206,3 +206,5 @@ transition:.5s;
 .mobile-nav-link.mobile-nav-open:nth-of-type(4) {
     transition-delay: .6s;
 }
+
+

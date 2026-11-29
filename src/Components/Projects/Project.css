@@ -88,6 +88,15 @@ align-items:center;
     height:100%;
 }
 
+.dual-btn-container a{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:5px;
+    border-top-left-radius:15px;
+    border-bottom-right-radius: 15px;
+}
+
 @media (max-width: 1130px){
 
   .project-left-content, .project-right-content{

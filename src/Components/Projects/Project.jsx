@@ -1,7 +1,8 @@
 import {projectList} from "../../assets/navLinks"
 import "./Project.css"
+import { FaRegFolderOpen } from "react-icons/fa6";
+import { FaCode } from "react-icons/fa";
 
-import React, { useRef, useState } from 'react';
 // Import Swiper React components
 import { Swiper, SwiperSlide } from 'swiper/react';
 
@@ -55,7 +56,7 @@ const Project = () => {
                               <h2>{project.name}</h2>
                               <p className="text">{project.insights}</p>
                               <div className="dual-btn-container">
-                                  <a className="filledBtn" href={project.src}>View Project</a><a className="outlinedBtn" href={project.code}>View Code</a>
+                                      <a className="filledBtn" href={project.src}><FaRegFolderOpen /> View Project</a><a className="outlinedBtn" href={project.code}><FaCode /> View Code</a>
                               </div>
                               <div className="project-tags">
                                 <h4 className="tag-title">Tech Used:</h4>

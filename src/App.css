@@ -7,16 +7,6 @@
     --primary-bg:  #282829;
 }
 
-/* html, body{
-    background: var(--primary-bg);
-    overflow-x:hidden;
-    overflow-y:visible;
-    height:100%;
-    width:100%;
-    scroll-behavior: smooth !important;
-    scroll-margin-top:100px;
-} */
-
 html {
     background: var(--primary-bg);
     scroll-behavior: smooth;

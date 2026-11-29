@@ -207,13 +207,3 @@ transition:.5s;
     transition-delay: .6s;
 }
 
-.mobile-nav-link {
-    transform: none !important;
-    transition: none !important;
-    pointer-events: auto !important;
-}
-
-.mobile-nav-container {
-    transition: none !important;
-}
-

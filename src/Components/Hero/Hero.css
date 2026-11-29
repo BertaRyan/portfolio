@@ -287,6 +287,12 @@ cursor:pointer;
     }
 }
 
+@media (max-width:390px){
+    .image-section-container img {
+            width: 550px;
+        }
+}
+
 @media (max-width: 375px){
     .image-section-container img {
             width: 600px;

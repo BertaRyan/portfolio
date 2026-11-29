@@ -147,11 +147,12 @@ transition:.5s;
 }
 
 .mobile-nav-link {
+    position:relative;
     transform: translateX(100vw);
     display: flex;
     font-size: 40px;
     color: white;
-    z-index: 10;
+    z-index: 99999999999999;
     transition: transform .4s ease;
 
     a {

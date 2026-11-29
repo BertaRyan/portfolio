@@ -154,7 +154,7 @@ transition:.5s;
     color: white;
     z-index: 99999999999999;
     transition: transform .4s ease;
-
+    pointer-events:fill;
     a {
         color: white;
         text-decoration: none;

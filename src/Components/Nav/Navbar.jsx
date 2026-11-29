@@ -17,7 +17,7 @@ const Navbar = () => {
                         return <li className="nav-link" key={link.id}><a href={link.path}>{link.name}</a></li>
                     })}
                 </ul>
-              <Hamburger color="white" className="mobile-nav" style={{zIndex: "99"}} onCLick={() => setOpen(!isOpen)} />
+        <Hamburger color="white" className="mobile-nav" style={{ zIndex: "99" }} toggled={isOpen} toggle={setOpen} />
                <div className={isOpen ? "mobile-nav-container open" : "mobile-nav-container"}>
                 <ul className="mobile-nav-list">
                   {

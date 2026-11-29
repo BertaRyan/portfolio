@@ -10,7 +10,7 @@ const Navbar = () => {
   return (
     <header>
         <nav>
-        <a className="navo-logo" href="#top"><div className="logo">Ryan <span className="accent-color">Berta</span></div></a>
+        <a className="nav-logo" href="#top"><div className="logo">Ryan <span className="accent-color">Berta</span></div></a>
             
                   <ul className="nav-links">
                     {navLinks.map((link) => {

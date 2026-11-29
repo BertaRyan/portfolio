@@ -6,7 +6,9 @@ import "./Navbar.css"
 const Navbar = () => {
     const [isOpen, setOpen] = useState(false)
     
-
+  useEffect(() => {
+    console.log("Mobile navigation state:", isOpen);
+  }, [isOpen]);
   return (
     <header>
         <nav>

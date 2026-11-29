@@ -8,7 +8,7 @@ import MONGODB from '../assets/icons8-mongodb-96.png'
 import AWS from '../assets/icons8-aws-96.png'
 
 //Project Imports
-import pokedex from "../assets/pokedex.webp"
+import pokedex from "../assets/Pokedex.webp"
 import drinkMaster from "../assets/drinkmaster.webp"
 import personDetector from "../assets/persondetector.webp"
 

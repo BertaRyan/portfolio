@@ -13,10 +13,6 @@ const Contact = () => {
                   border: "none",
                   width: "100%",
                   minHeight: "500px",
-<<<<<<< HEAD
-                  body:""
-=======
->>>>>>> 4d172ff81e603a029d1a9b6f4a74459f0de969a4
               }}
           />
       </section>

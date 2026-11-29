@@ -297,6 +297,9 @@ cursor:pointer;
     .image-section-container img {
             width: 600px;
         }
+                .dual-btn-container a {
+                    font-size: 12px !important;
+                }
 }
 @media(max-width:375px) and (max-height:678px){
     .image-section-container img {
@@ -325,4 +328,5 @@ cursor:pointer;
                  .hero-sub-heading {
                      font-size: 20px;
                  }
+                 
 }

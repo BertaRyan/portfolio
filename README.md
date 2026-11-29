@@ -1,16 +1,95 @@
-# React + Vite
+Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal developer portfolio showcasing my web development experience, technical skills, and featured projects. Built to highlight my work, demonstrate my approach to front-end development, and provide recruiters and potential clients with an easy way to explore my experience.
 
-Currently, two official plugins are available:
+🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+View Live Portfolio
 
-## React Compiler
+🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React.js – Component-based UI development
 
-## Expanding the ESLint configuration
+JavaScript (ES6+) – Application logic and interactivity
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+HTML5 – Semantic markup and structure
+
+CSS3 – Responsive layouts, styling, and animations
+
+Vite – Development server and build tooling
+
+Vercel – Deployment and hosting
+
+✨ Features
+
+Responsive design optimized for desktop, tablet, and mobile devices.
+
+Interactive navigation with mobile-friendly menu animations.
+
+Introduction and About Me sections highlighting my background and experience.
+
+Technical skills showcase.
+
+Featured projects with descriptions, technologies, and live demos.
+
+Contact section for professional inquiries.
+
+Downloadable resume for recruiters and hiring managers.
+
+Custom animations and interactive UI elements.
+
+📂 Featured Projects
+
+The portfolio highlights several projects demonstrating my development experience, including:
+
+Person Detector – A full-stack application demonstrating front-end and back-end integration.
+
+Pokédex – A React application working with API data, component architecture, and dynamic rendering.
+
+DrinkMaster – A drink discovery application demonstrating API integration, routing, and dynamic content.
+
+🚀 Getting Started
+
+To run the project locally:
+
+Clone the repository:
+
+git clone YOUR_REPOSITORY_URL
+
+Navigate into the project directory:
+
+cd developer-portfolio
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+Open the local URL provided by Vite in your browser.
+
+📦 Build
+
+To create a production build:
+
+npm run build
+
+To preview the production build locally:
+
+npm run preview
+
+👨‍💻 About Me
+
+I'm a Web Developer focused on building responsive, user-friendly web experiences. My experience includes front-end development, UI implementation, and working with modern JavaScript frameworks and technologies.
+
+I'm continuously expanding my knowledge of full-stack development and enjoy building projects that challenge me to learn new tools, solve problems, and improve my development skills.
+
+📬 Contact
+
+Interested in working together or discussing an opportunity?
+
+Visit my portfolio to view my projects, download my resume, or get in touch.
+
+

@@ -63,10 +63,16 @@ const Project = () => {
                                 <div className="project-tag-list">
                                 {project.tech.map((tech, index) =>{
                                     if(window.innerWidth < 500 && index <= 4){
-                                    
-                                        return <div className="tech-tag" style={{ background: `rgb(${Math.floor(Math.random() * 156)},${Math.floor(Math.random() * 156)},${Math.floor(Math.random() * 156)})` }}>
-                                            {tech}
-                                        </div>
+                                        if(inded % 2 === 0){
+                                            return <div className="tech-tag" style={{ background:"var(--primary-bg" }}>
+                                                {tech}
+                                            </div>
+                                        }else{
+                                            return <div className="tech-tag" style={{ background: "var(--accent-color" }}>
+                                                {tech}
+                                            </div>
+                                        }
+                                       
                                     } else if(window.innerWidth > 500){
                                         
                                         return <div className="tech-tag" style={{ background: `rgb(${Math.floor(Math.random() * 155)},${Math.floor(Math.random() * 156)},${Math.floor(Math.random() * 156)})` }}>

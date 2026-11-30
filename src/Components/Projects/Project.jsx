@@ -64,7 +64,7 @@ const Project = () => {
                                 {project.tech.map((tech, index) =>{
                                     if(window.innerWidth < 500 && index <= 4){
                                         if(index % 2 === 0){
-                                            return <div className="tech-tag" style={{ background:"var(--primary-bg" }}>
+                                            return <div className="tech-tag" style={{ background: "var(--primary-bg", border: "1px solid white", borderRadius: "25px" }}>
                                                 {tech}
                                             </div>
                                         }else{
@@ -76,7 +76,7 @@ const Project = () => {
                                     } else if(window.innerWidth > 500){
                                         
                                         if (index % 2 === 0) {
-                                            return <div className="tech-tag" style={{ background: "var(--primary-bg" }}>
+                                            return <div className="tech-tag" style={{ background: "var(--primary-bg", border:"1px solid white", borderRadius:"25px" }}>
                                                 {tech}
                                             </div>
                                         } else {

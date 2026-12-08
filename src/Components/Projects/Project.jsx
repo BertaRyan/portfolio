@@ -56,7 +56,7 @@ const Project = () => {
                               <h2>{project.name}</h2>
                               <p className="text">{project.insights}</p>
                               <div className="dual-btn-container">
-                                      <a className="filledBtn" href={project.src}><FaRegFolderOpen /> View Project</a><a className="outlinedBtn" href={project.code}><FaCode /> View Code</a>
+                                      <a className="filledBtn" href={project.src} target="_blank"><FaRegFolderOpen /> View Project</a><a className="outlinedBtn" href={project.code} target="_blank" ><FaCode /> View Code</a>
                               </div>
                               <div className="project-tags">
                                 <h4 className="tag-title">Tech Used:</h4>

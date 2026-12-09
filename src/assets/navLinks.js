@@ -11,6 +11,7 @@ import AWS from '../assets/icons8-aws-96.png'
 import pokedex from "../assets/Pokedex.webp"
 import drinkMaster from "../assets/drinkmaster.webp"
 import personDetector from "../assets/persondetector.webp"
+import weatherDashboard from "../assets/weather-dashboard-img.webp"
 
 export const navLinks = [
     {id:0, name: "Home", path:'#top' },
@@ -60,5 +61,15 @@ export const projectList = [
         btnName: "View Project",
         insights: "Building the DrinkMaster application helped me improve my skills with React, React Router, and working with external APIs. I gained hands-on experience fetching and filtering dynamic data, implementing search functionality, managing application state, and creating a responsive user experience with reusable components."
     },
+    {
+        id:3,
+        name:"Weather Dashboard",
+        src:"https://weather-app-olive-ten-99.vercel.app/",
+        code:"https://github.com/BertaRyan/weather-app",
+        tech:["React","React Router", "Dynamic Routes", "Styled Components", "CSS", "JS", "API"],
+        displayImage: weatherDashboard,
+        btnName: "View Project",
+        insights: "Building this weather dashboard strengthened my understanding of working with third-party APIs, handling asynchronous data, and transforming raw JSON responses into meaningful, user-friendly information. This project also improved my skills in dynamic rendering, state management, responsive design, and creating an intuitive user experience."
+    }
    
 ]
